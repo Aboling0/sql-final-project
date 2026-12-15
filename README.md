@@ -52,7 +52,10 @@ Key takeaways:
 Q&A: 
 
 Q: Why did I not add the data itself?
+
 A: It's too large! I have supplied the link to the original above, if you wish to follow it.
 
+
 Q: Why did I decide not to continue following the original train of thought on Query 4?
+
 A: Because I found a way more interesting question, and one that could actually be answered within the remaining time I had to finish this!
