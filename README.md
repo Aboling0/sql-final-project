@@ -9,7 +9,7 @@ I used the [Chocolate Sales Dataset](https://www.kaggle.com/datasets/ssssws/choc
 
 I picked it both because chocolate seemed mildly interesting, and because I knew there would be something to learn here. Before we get into the queries, what is the data structure? 
 
-> *Note: Used AI to help with writing this bit because it's repetitive, but rest assured I do understand the data structure.*
+> *Note: Used AI to help with writing this bit because it's repetitive, but rest assured I do understand the data structure. I also used it for formatting, but all takeaways are my own ideas.*
 
 ### The dataset has 5 tables:
 
