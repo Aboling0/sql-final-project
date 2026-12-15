@@ -53,8 +53,9 @@ Q&A:
 
 Q: Why did I not add the data itself?
 
-A: It's too large! I have supplied the link to the original above, if you wish to follow it.
+A: It's too large! I have supplied the link to the original above, if you wish to follow it, along with an image below proving I got it working.
 
+<img width="257" height="664" alt="Screenshot 2026-12-14 at 11 09 41 PM" src="https://github.com/user-attachments/assets/1e4c1140-666b-4ba6-a29f-77488986194d" />
 
 Q: Why did I decide not to continue following the original train of thought on Query 4?
 
